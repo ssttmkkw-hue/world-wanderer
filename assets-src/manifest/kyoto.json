@@ -1,0 +1,460 @@
+{
+ "kyoto/inn-room": {
+  "file": "kyoto/inn-room.webp",
+  "small": "kyoto/inn-room-s.webp",
+  "title": "Serene Hiiragiya Bekkan ryokan (Kyoto, Japan 2007)",
+  "author": "Paul Arps",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/slapers/6689156773",
+  "commons": "train/8360af7023b4ba3c"
+ },
+ "kyoto/inn-window": {
+  "file": "kyoto/inn-window.webp",
+  "small": "kyoto/inn-window-s.webp",
+  "title": "Japan-Kyoto-Daitoku-ji-zen-buddhist-temple-Daisen-in-Japan-Inland-Sea-April-2004",
+  "author": "tiarescott",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tiarescott/33507966",
+  "commons": "validation/ad1dd976f1c71820",
+  "pos": "45% 55%"
+ },
+ "kyoto/shirakawa": {
+  "file": "kyoto/shirakawa.webp",
+  "small": "kyoto/shirakawa-s.webp",
+  "title": "Cherry blossoms and Shirakawa river at Gion area in Kyoto, Japan; 桜と白川、祇園、京都",
+  "author": "Nullumayulife",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/41265963/4501832429",
+  "commons": "train/d226be2e515b6ef9"
+ },
+ "kyoto/shirakawa-night": {
+  "file": "kyoto/shirakawa-night.webp",
+  "small": "kyoto/shirakawa-night-s.webp",
+  "title": "Cherry blossoms at Gion, Kyoto",
+  "author": "yukihiro.m",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/matsudayukihiro/182521547",
+  "commons": "train/e0080cceafa79bec",
+  "pos": "55% 50%"
+ },
+ "kyoto/hanamikoji": {
+  "file": "kyoto/hanamikoji.webp",
+  "small": "kyoto/hanamikoji-s.webp",
+  "title": "祇園，花見小路通",
+  "author": "Jiashiang",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wangjs/2871460347",
+  "commons": "train/4b6092a832bc9af7"
+ },
+ "kyoto/hanamikoji-night": {
+  "file": "kyoto/hanamikoji-night.webp",
+  "small": "kyoto/hanamikoji-night-s.webp",
+  "title": "Gion, Kyoto.",
+  "author": "Jeremy Keith",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/adactio/15665935753",
+  "commons": "train/b783b196d2b5a624",
+  "pos": "60% 50%"
+ },
+ "kyoto/yasaka-pagoda": {
+  "file": "kyoto/yasaka-pagoda.webp",
+  "small": "kyoto/yasaka-pagoda-s.webp",
+  "title": "Sannenzaka Ninenzaka, Kyoto",
+  "author": "Indrik myneur",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/myneur/10803627636",
+  "commons": "train/6910857cf87b9017"
+ },
+ "kyoto/yasaka-dusk": {
+  "file": "kyoto/yasaka-dusk.webp",
+  "small": "kyoto/yasaka-dusk-s.webp",
+  "title": "The Art of Preserving One's Own Culture and Heritage XXIX (KYOTO/JAPAN/SANZEN-IN)",
+  "author": "Chi King",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/davelau/1157434370",
+  "commons": "train/6e43f6589e4194be",
+  "pos": "60% 30%"
+ },
+ "kyoto/teahouse": {
+  "file": "kyoto/teahouse.webp",
+  "small": "kyoto/teahouse-s.webp",
+  "title": "Entoku-in, Koudai-ji, Kyoto in rain",
+  "author": "Jun Seita",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jseita/10735913585",
+  "commons": "train/56e529f2695ca057",
+  "pos": "50% 40%"
+ },
+ "kyoto/kamogawa": {
+  "file": "kyoto/kamogawa.webp",
+  "small": "kyoto/kamogawa-s.webp",
+  "title": "Kamo River",
+  "author": "Izu navi",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/126057645@N04/14877708393",
+  "commons": "train/fc279020e023c063"
+ },
+ "kyoto/kamogawa-dusk": {
+  "file": "kyoto/kamogawa-dusk.webp",
+  "small": "kyoto/kamogawa-dusk-s.webp",
+  "title": "鴨川",
+  "author": "othree",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/othree/8658485710",
+  "commons": "train/79c21428688df5c7"
+ },
+ "kyoto/nishiki": {
+  "file": "kyoto/nishiki.webp",
+  "small": "kyoto/nishiki-s.webp",
+  "title": "京都 錦市場",
+  "author": "othree",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/othree/13990895142/",
+  "commons": "train/ada3cfc20846ae80"
+ },
+ "kyoto/shokudo": {
+  "file": "kyoto/shokudo.webp",
+  "small": "kyoto/shokudo-s.webp",
+  "title": "sushi bar, Gion, Kyoto, Japan",
+  "author": "Graham Stanley",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/grahamstanley/4854602029",
+  "commons": "train/0ac6459cddf33710",
+  "pos": "60% 50%"
+ },
+ "kyoto/kyoto-station": {
+  "file": "kyoto/kyoto-station.webp",
+  "small": "kyoto/kyoto-station-s.webp",
+  "title": "Kyoto Station",
+  "author": "yisris",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yisris/16274281008",
+  "commons": "train/74724aaec465c7b4"
+ },
+ "kyoto/kyoto-tower-night": {
+  "file": "kyoto/kyoto-tower-night.webp",
+  "small": "kyoto/kyoto-tower-night-s.webp",
+  "title": "Kyoto Tower",
+  "author": "studio tdes",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/thedailyenglishshow/3935979162",
+  "commons": "train/0b41320a107a02ba"
+ },
+ "kyoto/inari-torii": {
+  "file": "kyoto/inari-torii.webp",
+  "small": "kyoto/inari-torii-s.webp",
+  "title": "Fushimi Inari Taisha 伏見稲荷大社_07",
+  "author": "ajari",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ajari/3278367224",
+  "commons": "train/9ae5b3a348813d36",
+  "pos": "60% 50%"
+ },
+ "kyoto/inari-night": {
+  "file": "kyoto/inari-night.webp",
+  "small": "kyoto/inari-night-s.webp",
+  "title": "Fushimi Inari-taisha Shrine, Kyoto",
+  "author": "np&amp;djjewell",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/10110263@N03/4610729816",
+  "commons": "train/15986bda180c1edd",
+  "pos": "65% 50%"
+ },
+ "kyoto/inari-yotsutsuji": {
+  "file": "kyoto/inari-yotsutsuji.webp",
+  "small": "kyoto/inari-yotsutsuji-s.webp",
+  "title": "Kyoto",
+  "author": "Herry Lawford",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/herry/307766884",
+  "commons": "train/8953567f56cb2e63"
+ },
+ "kyoto/bamboo": {
+  "file": "kyoto/bamboo.webp",
+  "small": "kyoto/bamboo-s.webp",
+  "title": "Saga Arashiyama, Kyoto",
+  "author": "shinji_w",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/shisho_1975/4590964219",
+  "commons": "train/b2843e0e12db02c1",
+  "pos": "40% 50%"
+ },
+ "kyoto/togetsukyo": {
+  "file": "kyoto/togetsukyo.webp",
+  "small": "kyoto/togetsukyo-s.webp",
+  "title": "日本 京都 嵐山 渡月橋",
+  "author": "happynick",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/happynick/3613578931",
+  "commons": "train/22a0f8c16c8e94af",
+  "pos": "60% 60%"
+ },
+ "kyoto/togetsukyo-dusk": {
+  "file": "kyoto/togetsukyo-dusk.webp",
+  "small": "kyoto/togetsukyo-dusk-s.webp",
+  "title": "Arashiyama Sakura Park",
+  "author": "i.gunawan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/i-gunawan/17092403486",
+  "commons": "train/aa8e71bf9855f121"
+ },
+ "kyoto/dish-asagohan": {
+  "file": "kyoto/dish-asagohan.webp",
+  "small": "kyoto/dish-asagohan-s.webp",
+  "title": "Grilled yellowtail head meat, young kale in sesame sauce, miso soup with tofu, marinated garlic, and rice ハマチのカマ焼き、ケールの胡",
+  "author": "Naotake Murayama",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/naotakem/8694134463",
+  "commons": "train/d34484bcfb4871a8"
+ },
+ "kyoto/dish-okayu": {
+  "file": "kyoto/dish-okayu.webp",
+  "small": "kyoto/dish-okayu-s.webp",
+  "title": "okayu",
+  "author": "Masahiko OHKUBO",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mah_japan/2641965825",
+  "commons": "train/1d76eb92a8bc0b3a",
+  "pos": "35% 50%"
+ },
+ "kyoto/dish-yudofu": {
+  "file": "kyoto/dish-yudofu.webp",
+  "small": "kyoto/dish-yudofu-s.webp",
+  "title": "湯布院 亀の井別荘 ランチ　豆腐",
+  "author": "uemura",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ueblog/10609775906",
+  "commons": "train/b9355755e051721b",
+  "pos": "40% 50%"
+ },
+ "kyoto/dish-dashimaki": {
+  "file": "kyoto/dish-dashimaki.webp",
+  "small": "kyoto/dish-dashimaki-s.webp",
+  "title": "Making heart-shaped tamagoyaki",
+  "author": "Joy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/joyosity/16267265659",
+  "commons": "train/12f8c1ad4bdeefaa"
+ },
+ "kyoto/dish-matcha": {
+  "file": "kyoto/dish-matcha.webp",
+  "small": "kyoto/dish-matcha-s.webp",
+  "title": "お抹茶",
+  "author": "Jun Seita",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jseita/17813107582",
+  "commons": "train/859f329f0bc34833"
+ },
+ "kyoto/dish-sakuramochi": {
+  "file": "kyoto/dish-sakuramochi.webp",
+  "small": "kyoto/dish-sakuramochi-s.webp",
+  "title": "wagashi-ya",
+  "author": "Yuya Tamai",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tamaiyuya/8697927921",
+  "commons": "train/63c3d6d4480ba25d",
+  "pos": "25% 60%"
+ },
+ "kyoto/dish-warabimochi": {
+  "file": "kyoto/dish-warabimochi.webp",
+  "small": "kyoto/dish-warabimochi-s.webp",
+  "title": "抹茶わらびもちと抹茶",
+  "author": "Peachykeen103",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tommy103/7979046048",
+  "commons": "train/33c3a2f1a338cc61"
+ },
+ "kyoto/dish-dango": {
+  "file": "kyoto/dish-dango.webp",
+  "small": "kyoto/dish-dango-s.webp",
+  "title": "Mitarashi-dango",
+  "author": "Hajime Nagahata",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yakinik/4506786275",
+  "commons": "train/eddfdc3856c848ef",
+  "pos": "55% 55%"
+ },
+ "kyoto/dish-obanzai": {
+  "file": "kyoto/dish-obanzai.webp",
+  "small": "kyoto/dish-obanzai-s.webp",
+  "title": "Repas traditionnel japonais Kyoto",
+  "author": "L&#x27;amande",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/l_amande/5585345503",
+  "commons": "train/16d838cbdd6a9244"
+ },
+ "kyoto/dish-nishin-soba": {
+  "file": "kyoto/dish-nishin-soba.webp",
+  "small": "kyoto/dish-nishin-soba-s.webp",
+  "title": "年越し蕎麦",
+  "author": "ume-y",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ume-y/6627161587",
+  "commons": "train/4e10a5472c0d79ef"
+ },
+ "kyoto/dish-kitsune-udon": {
+  "file": "kyoto/dish-kitsune-udon.webp",
+  "small": "kyoto/dish-kitsune-udon-s.webp",
+  "title": "きつねうどん",
+  "author": "Armandas Jarusauskas",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/armandas/16585472818",
+  "commons": "train/ac6e54ffad0921a4"
+ },
+ "kyoto/dish-oyakodon": {
+  "file": "kyoto/dish-oyakodon.webp",
+  "small": "kyoto/dish-oyakodon-s.webp",
+  "title": "Oyakodon",
+  "author": "ryo katsuma",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/katsuma/8398819424",
+  "commons": "validation/dd0c7c5dbf2b84e2",
+  "pos": "40% 50%"
+ },
+ "kyoto/dish-takenoko-gohan": {
+  "file": "kyoto/dish-takenoko-gohan.webp",
+  "small": "kyoto/dish-takenoko-gohan-s.webp",
+  "title": "たけのこまいたけごはん",
+  "author": "yoppy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/spilt-milk/3431325154",
+  "commons": "train/b86ac339f533cf06"
+ },
+ "kyoto/ride-kix": {
+  "file": "kyoto/ride-kix.webp",
+  "small": "kyoto/ride-kix-s.webp",
+  "title": "大阪湾.",
+  "author": "陳 ポーハン",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pohan-camera/48524722",
+  "commons": "train/8283a042c3980390"
+ },
+ "kyoto/ride-haruka": {
+  "file": "kyoto/ride-haruka.webp",
+  "small": "kyoto/ride-haruka-s.webp",
+  "title": "Haruka Express Train",
+  "author": "Alex Brown",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/alexbrn/3016664984",
+  "commons": "train/7b3a0409a4c73cfe",
+  "pos": "35% 50%"
+ },
+ "kyoto/ride-toji": {
+  "file": "kyoto/ride-toji.webp",
+  "small": "kyoto/ride-toji-s.webp",
+  "title": "To-ji Temple, Kyoto",
+  "author": "yisris",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yisris/16460605561",
+  "commons": "train/f441803d5a7cb506",
+  "pos": "55% 40%"
+ },
+ "kyoto/ride-kyoto-platform": {
+  "file": "kyoto/ride-kyoto-platform.webp",
+  "small": "kyoto/ride-kyoto-platform-s.webp",
+  "title": "京都駅",
+  "author": "Yohko Matsuda",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yohcom/5501937499/",
+  "commons": "train/ba35ba3d26bb0f78"
+ },
+ "kyoto/ride-randen-omiya": {
+  "file": "kyoto/ride-randen-omiya.webp",
+  "small": "kyoto/ride-randen-omiya-s.webp",
+  "title": "Randen-Tenjingawa Station, Randen",
+  "author": "Kzaral",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kzaral/9017807920",
+  "commons": "train/e7cb5fe7535805ce"
+ },
+ "kyoto/ride-randen-street": {
+  "file": "kyoto/ride-randen-street.webp",
+  "small": "kyoto/ride-randen-street-s.webp",
+  "title": "Randen, Kyoto",
+  "author": "shinji_w",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/shisho_1975/19663503950",
+  "commons": "train/3458d58438d3ca01"
+ },
+ "kyoto/ride-randen-arashiyama": {
+  "file": "kyoto/ride-randen-arashiyama.webp",
+  "small": "kyoto/ride-randen-arashiyama-s.webp",
+  "title": "Purple train, purple train... #TAFKAP #kyoto",
+  "author": "Vernon Chan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vernieman/13694783314",
+  "commons": "train/7575e7ec9bcb094b"
+ },
+ "kyoto/ride-keihan-gion": {
+  "file": "kyoto/ride-keihan-gion.webp",
+  "small": "kyoto/ride-keihan-gion-s.webp",
+  "title": "Shijo Dori",
+  "author": "Sonny Abesamis",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/enerva/19335449789",
+  "commons": "train/07c61f5de024df0a",
+  "pos": "50% 65%"
+ },
+ "kyoto/ride-keihan-train": {
+  "file": "kyoto/ride-keihan-train.webp",
+  "small": "kyoto/ride-keihan-train-s.webp",
+  "title": "Tofukuji Station, Kyoto",
+  "author": "Kzaral",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kzaral/4562280115",
+  "commons": "train/be79094561154645"
+ },
+ "kyoto/ride-keihan-inari": {
+  "file": "kyoto/ride-keihan-inari.webp",
+  "small": "kyoto/ride-keihan-inari-s.webp",
+  "title": "Fushimi Inari Shrine",
+  "author": "chee.hong",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/chleong/11369698535",
+  "commons": "train/9ff7fb74d09aeb98"
+ }
+}

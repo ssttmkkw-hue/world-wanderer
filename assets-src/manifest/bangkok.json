@@ -1,0 +1,387 @@
+{
+ "bangkok/hotel-room": {
+  "file": "bangkok/hotel-room.webp",
+  "small": "bangkok/hotel-room-s.webp",
+  "title": "Bangkok Hotel Room",
+  "author": "Arun  Katiyar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/arunkatiyar/29739854",
+  "commons": "train/0f38e222c88bde76"
+ },
+ "bangkok/hotel-window": {
+  "file": "bangkok/hotel-window.webp",
+  "small": "bangkok/hotel-window-s.webp",
+  "title": "Bangkok Skyline 3",
+  "author": "Swaminathan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/araswami/2824020560",
+  "commons": "train/2e8b23c182c94ac4"
+ },
+ "bangkok/rooftop-night": {
+  "file": "bangkok/rooftop-night.webp",
+  "small": "bangkok/rooftop-night-s.webp",
+  "title": "Bangkok Skyline 4",
+  "author": "Swaminathan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/araswami/2831379609",
+  "commons": "train/43a18e577a370090"
+ },
+ "bangkok/soi-day": {
+  "file": "bangkok/soi-day.webp",
+  "small": "bangkok/soi-day-s.webp",
+  "title": "bangkok",
+  "author": "Imola Grácia Marjai",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mimolag/4147536841",
+  "commons": "train/57dcfcdf3f15b7de",
+  "pos": "60% 50%"
+ },
+ "bangkok/soi-night": {
+  "file": "bangkok/soi-night.webp",
+  "small": "bangkok/soi-night-s.webp",
+  "title": "Bangkok street restaurant",
+  "author": "Oleg Sidorenko",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/oksidor/5165041490",
+  "commons": "test/a7ef896a264feb39"
+ },
+ "bangkok/bts-station": {
+  "file": "bangkok/bts-station.webp",
+  "small": "bangkok/bts-station-s.webp",
+  "title": "Bangkok Skytrain station",
+  "author": "Esme Vos",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/esme/5383068683",
+  "commons": "train/d3b74dc666b4d4b4"
+ },
+ "bangkok/sathorn-pier": {
+  "file": "bangkok/sathorn-pier.webp",
+  "small": "bangkok/sathorn-pier-s.webp",
+  "title": "Bangkok In Transit - Tuk Tuk, Boat, Train, Foot, Car",
+  "author": "Walter Lim",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/coolinsights/6094539345",
+  "commons": "train/5551c2d7c39337cb"
+ },
+ "bangkok/wat-arun": {
+  "file": "bangkok/wat-arun.webp",
+  "small": "bangkok/wat-arun-s.webp",
+  "title": "Wat Arun and Red Fence 1",
+  "author": "Iwan Gabovitch",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/qubodup/14612878935",
+  "commons": "train/975f923073564abc",
+  "pos": "35% 40%"
+ },
+ "bangkok/wat-arun-sunset": {
+  "file": "bangkok/wat-arun-sunset.webp",
+  "small": "bangkok/wat-arun-sunset-s.webp",
+  "title": "Wat Arun",
+  "author": "Akinori YAMADA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/akyamada/14737059888",
+  "commons": "train/9742c0ddbc4c7729",
+  "pos": "50% 70%"
+ },
+ "bangkok/flower-market": {
+  "file": "bangkok/flower-market.webp",
+  "small": "bangkok/flower-market-s.webp",
+  "title": "Flower market, Bangkok",
+  "author": "Irene2005",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/irene2005/1399253887",
+  "commons": "train/b296b0429a85f2bd"
+ },
+ "bangkok/flower-market-night": {
+  "file": "bangkok/flower-market-night.webp",
+  "small": "bangkok/flower-market-night-s.webp",
+  "title": "flower market",
+  "author": "Jason Eppink",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jasoneppink/8422176634",
+  "commons": "test/3211777c6b979135"
+ },
+ "bangkok/yaowarat-day": {
+  "file": "bangkok/yaowarat-day.webp",
+  "small": "bangkok/yaowarat-day-s.webp",
+  "title": "Chinatown, Bangkok",
+  "author": "Nate Robert",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/naterobert/4562835321",
+  "commons": "train/343ea537f09e155f"
+ },
+ "bangkok/yaowarat-night": {
+  "file": "bangkok/yaowarat-night.webp",
+  "small": "bangkok/yaowarat-night-s.webp",
+  "title": "Night Market (Bangkok, Thailand)",
+  "author": "Shubert Ciencia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bigberto/2888385279",
+  "commons": "train/ae8d712d3fd776ea"
+ },
+ "bangkok/lumphini": {
+  "file": "bangkok/lumphini.webp",
+  "small": "bangkok/lumphini-s.webp",
+  "title": "Lumpini Park sunset 6",
+  "author": "Takahiro Yamagiwa",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yama2k/14557420864",
+  "commons": "train/22e624a188e82e0d",
+  "pos": "45% 60%"
+ },
+ "bangkok/monitor-lizard": {
+  "file": "bangkok/monitor-lizard.webp",
+  "small": "bangkok/monitor-lizard-s.webp",
+  "title": "Adult male Varanus salvator",
+  "author": "Varanaman_UK",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/132171776@N07/16891961407",
+  "commons": "train/861fc72099316926"
+ },
+ "bangkok/khlong-bang-luang": {
+  "file": "bangkok/khlong-bang-luang.webp",
+  "small": "bangkok/khlong-bang-luang-s.webp",
+  "title": "River shopping, Bangkok.",
+  "author": "spiraltri3e",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/spiral/219940345",
+  "commons": "train/f271940d95f18e0e"
+ },
+ "bangkok/khlong-coffee": {
+  "file": "bangkok/khlong-coffee.webp",
+  "small": "bangkok/khlong-coffee-s.webp",
+  "title": "Homes along the river - Bangkok, Thailand",
+  "author": "Kathy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/44603071@N00/14358688981",
+  "commons": "train/b706ae9e1d21e482"
+ },
+ "bangkok/dish-kra-pao": {
+  "file": "bangkok/dish-kra-pao.webp",
+  "small": "bangkok/dish-kra-pao-s.webp",
+  "title": "Pad Krapow Moo",
+  "author": "Ryan Snyder",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ryansnyder/5329148305",
+  "commons": "train/69531b9b0f2ab1c0"
+ },
+ "bangkok/dish-moo-ping": {
+  "file": "bangkok/dish-moo-ping.webp",
+  "small": "bangkok/dish-moo-ping-s.webp",
+  "title": "Satay barbecue, Bangkok, Thailand",
+  "author": "David McKelvey",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dgmckelvey/6906983890",
+  "commons": "train/fc5e925ceb2ba338"
+ },
+ "bangkok/dish-som-tam": {
+  "file": "bangkok/dish-som-tam.webp",
+  "small": "bangkok/dish-som-tam-s.webp",
+  "title": "Spicy Green Papaya Salad",
+  "author": "Maggie Hoffman",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/maggiejane/3518974756",
+  "commons": "train/0496db5b42e3e473"
+ },
+ "bangkok/dish-mango-sticky-rice": {
+  "file": "bangkok/dish-mango-sticky-rice.webp",
+  "small": "bangkok/dish-mango-sticky-rice-s.webp",
+  "title": "Cooking School Mango With Sticky Rice",
+  "author": "Jason Hutchens",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jason_hutchens/1813858949",
+  "commons": "train/4ef2153dc89902e6"
+ },
+ "bangkok/dish-cha-yen": {
+  "file": "bangkok/dish-cha-yen.webp",
+  "small": "bangkok/dish-cha-yen-s.webp",
+  "title": "thai iced tea",
+  "author": "medea_material",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/medea_material/5098020060",
+  "commons": "train/bdd32086ddab4a37",
+  "pos": "35% 40%"
+ },
+ "bangkok/dish-kuay-jap": {
+  "file": "bangkok/dish-kuay-jap.webp",
+  "small": "bangkok/dish-kuay-jap-s.webp",
+  "title": "Noodle soup with roasted duck and crispy pork ||| บะหมีเป็นย่างหมูกรอบน้ำ",
+  "author": "Vee Satayamas",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vscript/9275677930",
+  "commons": "validation/b17bbe9ac5ab9e91"
+ },
+ "bangkok/dish-hoi-tod": {
+  "file": "bangkok/dish-hoi-tod.webp",
+  "small": "bangkok/dish-hoi-tod-s.webp",
+  "title": "Greetings from Bangkok! Had my favourite Crispy Oyster Omelet (Hoy Tod) this evening.",
+  "author": "Maurina Rara",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/maurina/8542287164",
+  "commons": "train/98d7d198998d57da"
+ },
+ "bangkok/dish-pandan-toast": {
+  "file": "bangkok/dish-pandan-toast.webp",
+  "small": "bangkok/dish-pandan-toast-s.webp",
+  "title": "Breakfast @ Ya Kun Kaya Toast (ヤクン・カヤ・トースト, ららぽーと豊洲)",
+  "author": "Hajime NAKANO",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jetalone/1350094858",
+  "commons": "train/3abc6b0c1974be66"
+ },
+ "bangkok/dish-bua-loy": {
+  "file": "bangkok/dish-bua-loy.webp",
+  "small": "bangkok/dish-bua-loy-s.webp",
+  "title": "湯圓",
+  "author": "Philip Choi",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/superturtle/461462671",
+  "commons": "train/2dced4b9c2b6988d"
+ },
+ "bangkok/dish-pomegranate": {
+  "file": "bangkok/dish-pomegranate.webp",
+  "small": "bangkok/dish-pomegranate-s.webp",
+  "title": "Punica granatum (Pomegranate) - cultivated",
+  "author": "Arthur Chapman",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/arthur_chapman/3649049082/",
+  "commons": "test/be0f073377ff1d11"
+ },
+ "bangkok/ride-airport": {
+  "file": "bangkok/ride-airport.webp",
+  "small": "bangkok/ride-airport-s.webp",
+  "title": "Suvarnabhumi Airport, Bangkok",
+  "author": "Dennis Wong",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/denniswong/5277979450",
+  "commons": "train/5f8e291ae79b8914"
+ },
+ "bangkok/ride-arl": {
+  "file": "bangkok/ride-arl.webp",
+  "small": "bangkok/ride-arl-s.webp",
+  "title": "Skytrain at Silom",
+  "author": "Pietro Motta",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pietromotta/8001178916",
+  "commons": "train/a3ca817e9c8df401"
+ },
+ "bangkok/ride-bts-city": {
+  "file": "bangkok/ride-bts-city.webp",
+  "small": "bangkok/ride-bts-city-s.webp",
+  "title": "BTS Skytrain in Bangkok",
+  "author": "Fabio Achilli",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/travelourplanet/7997069605",
+  "commons": "train/9606cb802d54bf3c"
+ },
+ "bangkok/ride-boat-pier": {
+  "file": "bangkok/ride-boat-pier.webp",
+  "small": "bangkok/ride-boat-pier-s.webp",
+  "title": "Bangkok, Chao Phraya Express Boat",
+  "author": "Fabio Achilli",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/travelourplanet/6223055781",
+  "commons": "train/21794b9a7ffb5f90"
+ },
+ "bangkok/ride-boat-river": {
+  "file": "bangkok/ride-boat-river.webp",
+  "small": "bangkok/ride-boat-river-s.webp",
+  "title": "Bangkok Chao Phraya River",
+  "author": "Eric Pesik",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pesik/2988044622",
+  "commons": "train/ce1aa762412dcfc0"
+ },
+ "bangkok/ride-boat-watarun": {
+  "file": "bangkok/ride-boat-watarun.webp",
+  "small": "bangkok/ride-boat-watarun-s.webp",
+  "title": "Bangkok - Chao Praya Express & Wat Arun",
+  "author": "spotter_nl",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/30733371@N00/1338011012",
+  "commons": "train/56b0d8f43b398a21"
+ },
+ "bangkok/ride-bts-train": {
+  "file": "bangkok/ride-bts-train.webp",
+  "small": "bangkok/ride-bts-train-s.webp",
+  "title": "BTS Skytrain Station, Bangkok",
+  "author": "David McKelvey",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dgmckelvey/7053065159",
+  "commons": "train/01482dd4a953d98b"
+ },
+ "bangkok/ride-bts-inside": {
+  "file": "bangkok/ride-bts-inside.webp",
+  "small": "bangkok/ride-bts-inside-s.webp",
+  "title": "Bangkok",
+  "author": "Mountain/ \\Ash",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mountainash/8367395150",
+  "commons": "train/ce2081f409f0ff5a"
+ },
+ "bangkok/ride-tuktuk": {
+  "file": "bangkok/ride-tuktuk.webp",
+  "small": "bangkok/ride-tuktuk-s.webp",
+  "title": "Tuk Tuk",
+  "author": "kevin",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/p0tpie/8700636761/",
+  "commons": "test/9e5bd08a8b084920"
+ },
+ "bangkok/ride-tuktuk-night": {
+  "file": "bangkok/ride-tuktuk-night.webp",
+  "small": "bangkok/ride-tuktuk-night-s.webp",
+  "title": "A racing tuk-tuk",
+  "author": "James Cridland",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jamescridland/4293359688",
+  "commons": "train/8a6faa8d73650e03"
+ },
+ "bangkok/ride-chinatown-gate": {
+  "file": "bangkok/ride-chinatown-gate.webp",
+  "small": "bangkok/ride-chinatown-gate-s.webp",
+  "title": "Thailand 2015 - Bangkok",
+  "author": "Evo Flash",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/evoflash/16637906475",
+  "commons": "train/e9ee5942d1f581ab"
+ }
+}

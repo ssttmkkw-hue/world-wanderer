@@ -1,0 +1,485 @@
+{
+ "paris/hotel-room": {
+  "file": "paris/hotel-room.webp",
+  "small": "paris/hotel-room-s.webp",
+  "title": "Hotel du Louvre Paris Junior Suite Room 401",
+  "author": "Gary Bembridge",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tipsfortravellers/5552931847",
+  "commons": "train/e802add437d5891e",
+  "pos": "30% 50%"
+ },
+ "paris/window-rooftops": {
+  "file": "paris/window-rooftops.webp",
+  "small": "paris/window-rooftops-s.webp",
+  "title": "Parisian roofscape from IHP",
+  "author": "fdecomite",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fdecomite/8600253056",
+  "commons": "train/19be7126af684067",
+  "pos": "50% 70%"
+ },
+ "paris/contrescarpe": {
+  "file": "paris/contrescarpe.webp",
+  "small": "paris/contrescarpe-s.webp",
+  "title": "odeon",
+  "author": "Evan Bench",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/austinevan/5797660566",
+  "commons": "train/19e8d0fe8151c7fa"
+ },
+ "paris/cafe-interior": {
+  "file": "paris/cafe-interior.webp",
+  "small": "paris/cafe-interior-s.webp",
+  "title": "Cafe on Avenue de Champs-Elysees, Paris",
+  "author": "Tilemahos Efthimiadis",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/telemax/2797288948",
+  "commons": "train/0d1a851adab12f64"
+ },
+ "paris/cafe-terrace": {
+  "file": "paris/cafe-terrace.webp",
+  "small": "paris/cafe-terrace-s.webp",
+  "title": "Cafe, Paris, February 2012",
+  "author": "Daniel X. O&#x27;Neil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/juggernautco/6933276259",
+  "commons": "train/76f800612aaab626",
+  "pos": "65% 50%"
+ },
+ "paris/boulangerie": {
+  "file": "paris/boulangerie.webp",
+  "small": "paris/boulangerie-s.webp",
+  "title": "Une Boulangerie, Rue des Halles",
+  "author": "yisris",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yisris/2404959995",
+  "commons": "train/bade8ad0eaa266be"
+ },
+ "paris/mouffetard": {
+  "file": "paris/mouffetard.webp",
+  "small": "paris/mouffetard-s.webp",
+  "title": "Rue Mouffetard Food Market in Paris",
+  "author": "edwin.11",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/edwin11/2519368644",
+  "commons": "train/53ac7dbfce6aadb5"
+ },
+ "paris/arenes": {
+  "file": "paris/arenes.webp",
+  "small": "paris/arenes-s.webp",
+  "title": "Arenes de Lutece",
+  "author": "Shadowgate",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/shadowgate/12480454304",
+  "commons": "train/13930b9d03a30244"
+ },
+ "paris/metro-station": {
+  "file": "paris/metro-station.webp",
+  "small": "paris/metro-station-s.webp",
+  "title": "Tuileries Metro Station #2",
+  "author": "Mark Fugarino",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/designmark/18966923204",
+  "commons": "train/8b2820710a011ae2"
+ },
+ "paris/luxembourg": {
+  "file": "paris/luxembourg.webp",
+  "small": "paris/luxembourg-s.webp",
+  "title": "Luxembourg Palace, Paris",
+  "author": "Oh Paris",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/oh-paris/6092878641",
+  "commons": "train/f95c6809a2b81774"
+ },
+ "paris/bistro": {
+  "file": "paris/bistro.webp",
+  "small": "paris/bistro-s.webp",
+  "title": "Parisian Restaurant",
+  "author": "Alexander Baxevanis",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/futureshape/8582389855",
+  "commons": "train/d3b5e882f52623e3"
+ },
+ "paris/quais": {
+  "file": "paris/quais.webp",
+  "small": "paris/quais-s.webp",
+  "title": "Bouquinistes",
+  "author": "amaianos",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/aamaianos/9505819502",
+  "commons": "train/ed8c02c8b230bd4d"
+ },
+ "paris/quais-night": {
+  "file": "paris/quais-night.webp",
+  "small": "paris/quais-night-s.webp",
+  "title": "Notre Dame at Night",
+  "author": "NBphotostream",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/barmans/3516996078",
+  "commons": "train/86e688c154d8da6a"
+ },
+ "paris/pont-neuf": {
+  "file": "paris/pont-neuf.webp",
+  "small": "paris/pont-neuf-s.webp",
+  "title": "P18/Paris/Seine River and Old Pont Neuf/Ile de La Cité",
+  "author": "dany13",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dany13/5640294794",
+  "commons": "train/069de84b60e81a37"
+ },
+ "paris/pont-neuf-night": {
+  "file": "paris/pont-neuf-night.webp",
+  "small": "paris/pont-neuf-night-s.webp",
+  "title": "Seine, Paris",
+  "author": "Marit &amp; Toomas Hinnosaar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/hinnosaar/10922143125",
+  "commons": "train/cf6321b493ad04ac"
+ },
+ "paris/louvre": {
+  "file": "paris/louvre.webp",
+  "small": "paris/louvre-s.webp",
+  "title": "La Pyramide and fountains",
+  "author": "Clare Wilkinson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/44743850@N00/614292506",
+  "commons": "train/14333629ed962f38"
+ },
+ "paris/louvre-night": {
+  "file": "paris/louvre-night.webp",
+  "small": "paris/louvre-night-s.webp",
+  "title": "Louvre la Nuit",
+  "author": "Enrique Fernández",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/quique_fs/20300640821",
+  "commons": "train/f6000d5b73ecd4bc"
+ },
+ "paris/montmartre": {
+  "file": "paris/montmartre.webp",
+  "small": "paris/montmartre-s.webp",
+  "title": "View of Paris From Montmartre",
+  "author": "edwin.11",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/edwin11/2519359118",
+  "commons": "train/90e4e089904dba70"
+ },
+ "paris/montmartre-night": {
+  "file": "paris/montmartre-night.webp",
+  "small": "paris/montmartre-night-s.webp",
+  "title": "Basilica of the Sacred Heart Nighttime Candid Street Photography Montmartre Area Paris France 2015 Europe Trip August 11",
+  "author": "Steven Depolo",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stevendepolo/20586575140",
+  "commons": "train/0fe36954b427e8c4"
+ },
+ "paris/gare-du-nord": {
+  "file": "paris/gare-du-nord.webp",
+  "small": "paris/gare-du-nord-s.webp",
+  "title": "GARE DU NORD-08 090414 CPS",
+  "author": "Chris Sampson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lodekka/13955205722/",
+  "commons": "train/4a23924566869e16"
+ },
+ "paris/croissant": {
+  "file": "paris/croissant.webp",
+  "small": "paris/croissant-s.webp",
+  "title": "Maple Street Patisserie Croissant",
+  "author": "Infrogmation of New Orleans",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/infrogmation/10495151666",
+  "commons": "train/d7cb7fd10eb36cf2"
+ },
+ "paris/pain-au-chocolat": {
+  "file": "paris/pain-au-chocolat.webp",
+  "small": "paris/pain-au-chocolat-s.webp",
+  "title": "Pain au chocolat",
+  "author": "Victoria Catterson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/cowlet/2812135572",
+  "commons": "test/ae481c742ef43f14"
+ },
+ "paris/baguette": {
+  "file": "paris/baguette.webp",
+  "small": "paris/baguette-s.webp",
+  "title": "Baguette",
+  "author": "Yukiko Matsuoka",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yukikomatsuoka/12138445895",
+  "commons": "validation/c5b68c01a922931d"
+ },
+ "paris/jambon-beurre": {
+  "file": "paris/jambon-beurre.webp",
+  "small": "paris/jambon-beurre-s.webp",
+  "title": "London / 倫敦 - Barrel Boulangerie",
+  "author": "Blowing Puffer Fish",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/changyisheng/6892960426",
+  "commons": "test/e25bea54c1e3265b"
+ },
+ "paris/flan": {
+  "file": "paris/flan.webp",
+  "small": "paris/flan-s.webp",
+  "title": "Jean Philippe Patisserie Vanilla Flan",
+  "author": "Calgary Reviews",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/calgaryreviews/5644475668",
+  "commons": "train/a221aa95f604e434"
+ },
+ "paris/cafe-espresso": {
+  "file": "paris/cafe-espresso.webp",
+  "small": "paris/cafe-espresso-s.webp",
+  "title": "Un cafe",
+  "author": "Bev Sykes",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/basykes/3695014498",
+  "commons": "train/02b0a7a36f92ae2a"
+ },
+ "paris/cafe-creme": {
+  "file": "paris/cafe-creme.webp",
+  "small": "paris/cafe-creme-s.webp",
+  "title": "Cafe Paris",
+  "author": "Mark Morgan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/markmorgantrinidad/15228831949",
+  "commons": "test/4621bcf131594138"
+ },
+ "paris/tartine": {
+  "file": "paris/tartine.webp",
+  "small": "paris/tartine-s.webp",
+  "title": "petit dejeuner at jean lamour brasserie in Nancy, France",
+  "author": "julie corsi",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/corsinet/7292211132",
+  "commons": "train/4f089bc9700c6093"
+ },
+ "paris/croque-monsieur": {
+  "file": "paris/croque-monsieur.webp",
+  "small": "paris/croque-monsieur-s.webp",
+  "title": "jambon & gruyere sandwich, tartine",
+  "author": "Timothy Vollmer",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sixteenmilesofstring/2115553219",
+  "commons": "train/5d12cc04a2052beb"
+ },
+ "paris/kir": {
+  "file": "paris/kir.webp",
+  "small": "paris/kir-s.webp",
+  "title": "Kir Royale",
+  "author": "Tim Lucas",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/toolmantim/7963804856",
+  "commons": "train/56cf97bed0501a4c"
+ },
+ "paris/oeuf-mayo": {
+  "file": "paris/oeuf-mayo.webp",
+  "small": "paris/oeuf-mayo-s.webp",
+  "title": "More Deviled Eggs",
+  "author": "Daniel Zemans",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/28655296@N05/20257286180",
+  "commons": "train/4ac2d695edf72669"
+ },
+ "paris/blanquette": {
+  "file": "paris/blanquette.webp",
+  "small": "paris/blanquette-s.webp",
+  "title": "Veal stew with apples and potatoes",
+  "author": "Luca Nebuloni",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nebulux/13886150756",
+  "commons": "train/15a50aaf76ed69d3"
+ },
+ "paris/steak-frites": {
+  "file": "paris/steak-frites.webp",
+  "small": "paris/steak-frites-s.webp",
+  "title": "relais de venise steak frites",
+  "author": "Krista",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/scaredykat/3806829540",
+  "commons": "train/0da605e41515da7e"
+ },
+ "paris/tarte-tatin": {
+  "file": "paris/tarte-tatin.webp",
+  "small": "paris/tarte-tatin-s.webp",
+  "title": "tarte tatin",
+  "author": "Salvatore D&#x27;Alia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/saldalia/8253453980",
+  "commons": "train/7d8b4fc3fea4deef"
+ },
+ "paris/ile-flottante": {
+  "file": "paris/ile-flottante.webp",
+  "small": "paris/ile-flottante-s.webp",
+  "title": "&quot;Floating Island&quot;, mango, coconut tapioca, meringue and coriander ice cream",
+  "author": "T.Tseng",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/68147320@N02/8372984724",
+  "commons": "train/6f97ad09d3a39a31"
+ },
+ "paris/cdg": {
+  "file": "paris/cdg.webp",
+  "small": "paris/cdg-s.webp",
+  "title": "aéroport Charles-de-Gaulle TGV (FR93,TREMBLEY-EN-FRANCE)",
+  "author": "jean-louis Zimmermann",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jeanlouis_zimmermann/9507364859/",
+  "commons": "train/651fff9ed3d6c681"
+ },
+ "paris/rer-b": {
+  "file": "paris/rer-b.webp",
+  "small": "paris/rer-b-s.webp",
+  "title": "RER A",
+  "author": "patrick janicek",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/marsupilami92/8036293803",
+  "commons": "train/4c12b038aff21562"
+ },
+ "paris/gare-du-nord-facade": {
+  "file": "paris/gare-du-nord-facade.webp",
+  "small": "paris/gare-du-nord-facade-s.webp",
+  "title": "Gare du Nord",
+  "author": "Matty Ring",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mattring/2419151188/",
+  "commons": "train/91ad499960ada35a"
+ },
+ "paris/metro-train": {
+  "file": "paris/metro-train.webp",
+  "small": "paris/metro-train-s.webp",
+  "title": "RATP MF 01 032 Barbès – Rochechouart",
+  "author": "Roel Hemkes",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rhemkes/14270060682",
+  "commons": "train/04f073c67e273586"
+ },
+ "paris/metro-interior": {
+  "file": "paris/metro-interior.webp",
+  "small": "paris/metro-interior-s.webp",
+  "title": "Paris Metro Inside",
+  "author": "Annie Mole",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/anniemole/116325280",
+  "commons": "train/52f5889afb654762"
+ },
+ "paris/abbesses": {
+  "file": "paris/abbesses.webp",
+  "small": "paris/abbesses-s.webp",
+  "title": "A nice bit of Montmartre",
+  "author": "James Cridland",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jamescridland/4067829857",
+  "commons": "train/3f8cba2b91054d33"
+ },
+ "paris/montmartre-steps": {
+  "file": "paris/montmartre-steps.webp",
+  "small": "paris/montmartre-steps-s.webp",
+  "title": "Ner från Montmartre",
+  "author": "Magnus D",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/magnus_d/3994094290",
+  "commons": "train/370000d109a3c736"
+ },
+ "paris/batobus": {
+  "file": "paris/batobus.webp",
+  "small": "paris/batobus-s.webp",
+  "title": "Paris _Ile de La Cite",
+  "author": "Kathleen Tyler Conklin",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ktylerconk/879723409",
+  "commons": "train/8ff1727900005e78"
+ },
+ "paris/seine-bridges": {
+  "file": "paris/seine-bridges.webp",
+  "small": "paris/seine-bridges-s.webp",
+  "title": "P30/Paris/Seine River Old Pont neuf Left side Seine River",
+  "author": "dany13",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dany13/5639720397",
+  "commons": "train/ab98057282586baa"
+ },
+ "paris/louvre-seine": {
+  "file": "paris/louvre-seine.webp",
+  "small": "paris/louvre-seine-s.webp",
+  "title": "Bord de Seine (PARIS,FR75)",
+  "author": "jean-louis Zimmermann",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jeanlouis_zimmermann/22245503030",
+  "commons": "train/1107c6c3a05424a5"
+ },
+ "paris/odeon-night": {
+  "file": "paris/odeon-night.webp",
+  "small": "paris/odeon-night-s.webp",
+  "title": "paris night",
+  "author": "zoetnet",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/zoetnet/4936315100",
+  "commons": "train/589d3e14056e0960"
+ },
+ "paris/pantheon-night": {
+  "file": "paris/pantheon-night.webp",
+  "small": "paris/pantheon-night-s.webp",
+  "title": "Evening Light on the Pantheon",
+  "author": "Tom Hilton",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tomhilton/18134964021",
+  "commons": "train/f0a1205e294e2e65"
+ },
+ "paris/latin-quarter-night": {
+  "file": "paris/latin-quarter-night.webp",
+  "small": "paris/latin-quarter-night-s.webp",
+  "title": "Latin quarter",
+  "author": "David Siu",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dwysiu/463643032",
+  "commons": "train/1dc066523e2f72be"
+ }
+}

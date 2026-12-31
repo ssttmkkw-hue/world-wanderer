@@ -1,0 +1,401 @@
+{
+ "lauterbrunnen/room": {
+  "file": "lauterbrunnen/room.webp",
+  "small": "lauterbrunnen/room-s.webp",
+  "title": "03 Zirbenzimmer",
+  "author": "Bad  Kleinkirchheim",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/badkleinkirchheim/15320613487",
+  "commons": "train/36a56f2aec5afbe5",
+  "pos": "58% 50%"
+ },
+ "lauterbrunnen/window": {
+  "file": "lauterbrunnen/window.webp",
+  "small": "lauterbrunnen/window-s.webp",
+  "title": "Switzerland - Lauterbrunnen",
+  "author": "Spencer Thomas",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/spencerthomas/379740225",
+  "commons": "train/3bb28f05a57cda00",
+  "pos": "70% 50%"
+ },
+ "lauterbrunnen/village": {
+  "file": "lauterbrunnen/village.webp",
+  "small": "lauterbrunnen/village-s.webp",
+  "title": "Lauterbrunnen Valley",
+  "author": "Paul Stephenson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/paul_stephenson/58465967",
+  "commons": "train/bf8477aec945af35",
+  "pos": "60% 70%"
+ },
+ "lauterbrunnen/village-night": {
+  "file": "lauterbrunnen/village-night.webp",
+  "small": "lauterbrunnen/village-night-s.webp",
+  "title": "Rheineck by Night",
+  "author": "Kecko",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kecko/15813914389",
+  "commons": "train/91fd73639552adb2"
+ },
+ "lauterbrunnen/stube": {
+  "file": "lauterbrunnen/stube.webp",
+  "small": "lauterbrunnen/stube-s.webp",
+  "title": "Hotel Bareiss: stube",
+  "author": "Roman Boed",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/romanboed/10562103294",
+  "commons": "train/4a47ec3071c470a9"
+ },
+ "lauterbrunnen/station": {
+  "file": "lauterbrunnen/station.webp",
+  "small": "lauterbrunnen/station-s.webp",
+  "title": "Grindlewald to Kleine Scheidegg to Lauterbrunnen",
+  "author": "Mike Bean",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/38226774@N00/9101050349",
+  "commons": "train/a47d28199cd823f0"
+ },
+ "lauterbrunnen/staubbach": {
+  "file": "lauterbrunnen/staubbach.webp",
+  "small": "lauterbrunnen/staubbach-s.webp",
+  "title": "Lauterbrunnen",
+  "author": "Noel Reynolds",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/29237715@N05/7297409636",
+  "commons": "train/26fa7d08ff680a9c",
+  "pos": "78% 45%"
+ },
+ "lauterbrunnen/valley": {
+  "file": "lauterbrunnen/valley.webp",
+  "small": "lauterbrunnen/valley-s.webp",
+  "title": "Switzerland",
+  "author": "Tamas",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/travellingtamas/291169825",
+  "commons": "train/0be9d79ccf502f3c",
+  "pos": "50% 60%"
+ },
+ "lauterbrunnen/trummelbach": {
+  "file": "lauterbrunnen/trummelbach.webp",
+  "small": "lauterbrunnen/trummelbach-s.webp",
+  "title": "Pfäfers - Tamina Canyon Schwattenfall",
+  "author": "Kecko",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kecko/17906545491",
+  "commons": "train/635e1a04b7f1a1df",
+  "pos": "35% 50%"
+ },
+ "lauterbrunnen/hut": {
+  "file": "lauterbrunnen/hut.webp",
+  "small": "lauterbrunnen/hut-s.webp",
+  "title": "Swiss Barn",
+  "author": "emarschn",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jaxed/42428598",
+  "commons": "train/3664fcaca36c43c8",
+  "pos": "60% 50%"
+ },
+ "lauterbrunnen/wengen": {
+  "file": "lauterbrunnen/wengen.webp",
+  "small": "lauterbrunnen/wengen-s.webp",
+  "title": "Lauterbrunnen, Switzerland",
+  "author": "Robbie Shade",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rjshade/7951239816",
+  "commons": "train/bac7bead1462ac6b"
+ },
+ "lauterbrunnen/murren": {
+  "file": "lauterbrunnen/murren.webp",
+  "small": "lauterbrunnen/murren-s.webp",
+  "title": "Murren",
+  "author": "Todd Petrie",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/58869428@N05/18796808622",
+  "commons": "train/1cce701dd8c1407c"
+ },
+ "lauterbrunnen/murren-sunset": {
+  "file": "lauterbrunnen/murren-sunset.webp",
+  "small": "lauterbrunnen/murren-sunset-s.webp",
+  "title": "Eiger, Mönch and Jungfrau - Switzerland",
+  "author": "Gustavo Naharro",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gnaharro/8151895882/",
+  "commons": "train/99c50d08eee089f3",
+  "pos": "60% 50%"
+ },
+ "lauterbrunnen/terrace": {
+  "file": "lauterbrunnen/terrace.webp",
+  "small": "lauterbrunnen/terrace-s.webp",
+  "title": "hiking Jungfrau, Switzerland - day 3",
+  "author": "Rick McCharles",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rickmccharles/3870804768",
+  "commons": "train/664a48e3fb41ba52",
+  "pos": "70% 60%"
+ },
+ "lauterbrunnen/iseltwald": {
+  "file": "lauterbrunnen/iseltwald.webp",
+  "small": "lauterbrunnen/iseltwald-s.webp",
+  "title": "Brienzer See",
+  "author": "Falk Lademann",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/coreforce/347672127",
+  "commons": "train/d02d90b799972954"
+ },
+ "lauterbrunnen/dish-fondue": {
+  "file": "lauterbrunnen/dish-fondue.webp",
+  "small": "lauterbrunnen/dish-fondue-s.webp",
+  "title": "Cheese fondue at le Basilic, Les Houches",
+  "author": "Heather Cowper",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/heatheronhertravels/4968169486",
+  "commons": "train/784fcf0fc0fa249f",
+  "pos": "30% 15%"
+ },
+ "lauterbrunnen/dish-raclette": {
+  "file": "lauterbrunnen/dish-raclette.webp",
+  "small": "lauterbrunnen/dish-raclette-s.webp",
+  "title": "Raclette",
+  "author": "Vasile Cotovanu",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vasile23/3034985495",
+  "commons": "train/b85045d7655e14f9"
+ },
+ "lauterbrunnen/dish-rosti": {
+  "file": "lauterbrunnen/dish-rosti.webp",
+  "small": "lauterbrunnen/dish-rosti-s.webp",
+  "title": "Rosti",
+  "author": "oatsy40",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/oatsy40/14477081022",
+  "commons": "test/ab2a16f507ff93d4"
+ },
+ "lauterbrunnen/dish-meringue": {
+  "file": "lauterbrunnen/dish-meringue.webp",
+  "small": "lauterbrunnen/dish-meringue-s.webp",
+  "title": "Vanessa's Pavlova",
+  "author": "brett jordan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/x1brett/6022041213",
+  "commons": "train/4288ceefca0b4f07"
+ },
+ "lauterbrunnen/dish-beer": {
+  "file": "lauterbrunnen/dish-beer.webp",
+  "small": "lauterbrunnen/dish-beer-s.webp",
+  "title": "Extreme Environments - Summer and winter tourist maps and a beer! Planning future trips! Kleine Scheidegg, Switzerland",
+  "author": "Richard Allaway",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/geographyalltheway_photos/14916633395",
+  "commons": "train/00e6ff0ba3e1deb1",
+  "pos": "85% 40%"
+ },
+ "lauterbrunnen/dish-aelplermagronen": {
+  "file": "lauterbrunnen/dish-aelplermagronen.webp",
+  "small": "lauterbrunnen/dish-aelplermagronen-s.webp",
+  "title": "mac and cheese-2",
+  "author": "jules",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stone-soup/11411748934",
+  "commons": "test/3a8b711ebbe55739"
+ },
+ "lauterbrunnen/dish-hobelkaese": {
+  "file": "lauterbrunnen/dish-hobelkaese.webp",
+  "small": "lauterbrunnen/dish-hobelkaese-s.webp",
+  "title": "Cheese Board",
+  "author": "Kimberly Vardeman",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kimberlykv/7231683588",
+  "commons": "validation/4b6d3c391753e5ce"
+ },
+ "lauterbrunnen/dish-nussgipfel": {
+  "file": "lauterbrunnen/dish-nussgipfel.webp",
+  "small": "lauterbrunnen/dish-nussgipfel-s.webp",
+  "title": "Cafe Churchill - Almond Croissant",
+  "author": "Calgary Reviews",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/calgaryreviews/6749063217",
+  "commons": "train/2fb9ae0cff508a2d"
+ },
+ "lauterbrunnen/dish-rivella": {
+  "file": "lauterbrunnen/dish-rivella.webp",
+  "small": "lauterbrunnen/dish-rivella-s.webp",
+  "title": "Schweizer Limonade",
+  "author": "Falk Lademann",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/coreforce/2490777424",
+  "commons": "train/121980ef9352843e",
+  "pos": "45% 50%"
+ },
+ "lauterbrunnen/dish-schale": {
+  "file": "lauterbrunnen/dish-schale.webp",
+  "small": "lauterbrunnen/dish-schale-s.webp",
+  "title": "Milchkaffee zum Sonntagsfrühstück",
+  "author": "bibliothekarin",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bibliothekarin/8108852673",
+  "commons": "train/63abc10e0b5d1717",
+  "pos": "60% 35%"
+ },
+ "lauterbrunnen/ride-zrh": {
+  "file": "lauterbrunnen/ride-zrh.webp",
+  "small": "lauterbrunnen/ride-zrh-s.webp",
+  "title": "SBB Driving trailer - Olten 27.02.15",
+  "author": "Paul Smith",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/widnes_road/16716569378",
+  "commons": "train/5cde059cc3c0ccea",
+  "pos": "75% 60%"
+ },
+ "lauterbrunnen/ride-thunersee": {
+  "file": "lauterbrunnen/ride-thunersee.webp",
+  "small": "lauterbrunnen/ride-thunersee-s.webp",
+  "title": "Spiez",
+  "author": "Vasile Cotovanu",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vasile23/2412949423",
+  "commons": "train/39e7b7d36d8e3794",
+  "pos": "45% 75%"
+ },
+ "lauterbrunnen/ride-bob": {
+  "file": "lauterbrunnen/ride-bob.webp",
+  "small": "lauterbrunnen/ride-bob-s.webp",
+  "title": "Göschenen -  Matterhorn Gotthard Bahn",
+  "author": "Kecko",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kecko/9558906590",
+  "commons": "train/9c82967db8cb5f56",
+  "pos": "45% 50%"
+ },
+ "lauterbrunnen/ride-valley": {
+  "file": "lauterbrunnen/ride-valley.webp",
+  "small": "lauterbrunnen/ride-valley-s.webp",
+  "title": "Mountains, mountains, mountains",
+  "author": "Els",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/69070275@N03/8522968955/",
+  "commons": "train/d59ab26222e66ac1"
+ },
+ "lauterbrunnen/ride-wab-station": {
+  "file": "lauterbrunnen/ride-wab-station.webp",
+  "small": "lauterbrunnen/ride-wab-station-s.webp",
+  "title": "Train through the Eiger",
+  "author": "Mike Hauser",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/35314767@N00/5130585495/",
+  "commons": "train/932a301d3f80b650",
+  "pos": "60% 60%"
+ },
+ "lauterbrunnen/ride-wab-valley": {
+  "file": "lauterbrunnen/ride-wab-valley.webp",
+  "small": "lauterbrunnen/ride-wab-valley-s.webp",
+  "title": "Overlooking the Lauterbrunnen valley",
+  "author": "Rutger Tuller",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bennecontentos/2849867585",
+  "commons": "train/4a8bb232b7a107df"
+ },
+ "lauterbrunnen/ride-wab-wengen": {
+  "file": "lauterbrunnen/ride-wab-wengen.webp",
+  "small": "lauterbrunnen/ride-wab-wengen-s.webp",
+  "title": "Jungfraujoch",
+  "author": "rockyeda",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rockyeda/18831183490",
+  "commons": "train/d42f7e6982a33547",
+  "pos": "30% 80%"
+ },
+ "lauterbrunnen/ride-cabin": {
+  "file": "lauterbrunnen/ride-cabin.webp",
+  "small": "lauterbrunnen/ride-cabin-s.webp",
+  "title": "Schilthorn Cable Car in Gimmelwald",
+  "author": "edwin.11",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/edwin11/2521121591",
+  "commons": "test/f2f9e82d15808a60",
+  "pos": "45% 40%"
+ },
+ "lauterbrunnen/ride-blm": {
+  "file": "lauterbrunnen/ride-blm.webp",
+  "small": "lauterbrunnen/ride-blm-s.webp",
+  "title": "Lauterbrunnen – Mürren Trail - Switzerland",
+  "author": "Alexandre Breveglieri",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/breveglieri/16240759278",
+  "commons": "train/77e6703ff824bf48"
+ },
+ "lauterbrunnen/ride-winteregg": {
+  "file": "lauterbrunnen/ride-winteregg.webp",
+  "small": "lauterbrunnen/ride-winteregg-s.webp",
+  "title": "The famous Jungfrau seen from Männlichen",
+  "author": "Els",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/69070275@N03/12289650916",
+  "commons": "train/e812382beb5738cf"
+ },
+ "lauterbrunnen/ride-ship": {
+  "file": "lauterbrunnen/ride-ship.webp",
+  "small": "lauterbrunnen/ride-ship-s.webp",
+  "title": "le lac de Brienz à Bönigen",
+  "author": "Gérard Colombat",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gerard_colombat/14887131320",
+  "commons": "train/386d43c60cafd5f1"
+ },
+ "lauterbrunnen/ride-lake": {
+  "file": "lauterbrunnen/ride-lake.webp",
+  "small": "lauterbrunnen/ride-lake-s.webp",
+  "title": "Fleurs_lac_Brienz",
+  "author": "Gérard Colombat",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gerard_colombat/14328622907",
+  "commons": "train/3fa0f3ddb7f4f955"
+ },
+ "lauterbrunnen/ride-iseltwald": {
+  "file": "lauterbrunnen/ride-iseltwald.webp",
+  "small": "lauterbrunnen/ride-iseltwald-s.webp",
+  "title": "Brienzersee ...",
+  "author": "Erich von Allmen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/erichvonallmen/22029508006",
+  "commons": "train/4122b3b852029917"
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "istanbul/sirkeci": {
+  "file": "istanbul/sirkeci.webp",
+  "small": "istanbul/sirkeci-s.webp",
+  "title": "Sirkeci station",
+  "author": "Maxpax",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/maxpax/3434222177",
+  "commons": "train/e3c27c99ab068cb3"
+ },
+ "istanbul/hotel-terrace": {
+  "file": "istanbul/hotel-terrace.webp",
+  "small": "istanbul/hotel-terrace-s.webp",
+  "title": "Sunset from the roof bar at Daphne Hotel, Istanbul",
+  "author": "Dave Proffer",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/deepphoto/3945620760",
+  "commons": "train/2a2feec4977bc2cc",
+  "pos": "50% 70%"
+ },
+ "istanbul/window": {
+  "file": "istanbul/window.webp",
+  "small": "istanbul/window-s.webp",
+  "title": "Istanbul - Oct 2008 - Sultan Ahmet from Agia Sophia",
+  "author": "Gareth Williams",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gareth1953/4141621561",
+  "commons": "train/753e36381a7e8380"
+ },
+ "istanbul/sultanahmet": {
+  "file": "istanbul/sultanahmet.webp",
+  "small": "istanbul/sultanahmet-s.webp",
+  "title": "Blue Mosque with fountain at sunset",
+  "author": "Ivan Mlinaric",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/eye1/3912648165/",
+  "commons": "train/7f099f991ade470d"
+ },
+ "istanbul/sultanahmet-night": {
+  "file": "istanbul/sultanahmet-night.webp",
+  "small": "istanbul/sultanahmet-night-s.webp",
+  "title": "Blue Mosque",
+  "author": "Harold Litwiler",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/a_little_brighter/14485253388",
+  "commons": "train/4c6e46a0456cc843"
+ },
+ "istanbul/hagia-sophia": {
+  "file": "istanbul/hagia-sophia.webp",
+  "small": "istanbul/hagia-sophia-s.webp",
+  "title": "Mezquita Santa Sofía de Constantinopla",
+  "author": "Silviapef",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/silviavk/4432302590",
+  "commons": "train/4c3a5fe0a8fc0206"
+ },
+ "istanbul/gulhane": {
+  "file": "istanbul/gulhane.webp",
+  "small": "istanbul/gulhane-s.webp",
+  "title": "Istanbul",
+  "author": "Schezar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rym/7994491914",
+  "commons": "train/7f691ec18bb50b07"
+ },
+ "istanbul/setustu": {
+  "file": "istanbul/setustu.webp",
+  "small": "istanbul/setustu-s.webp",
+  "title": "Istanbul, Turkey",
+  "author": "YoTuT",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yotut/326466826",
+  "commons": "train/62efa2ab1bd6571d"
+ },
+ "istanbul/bazaar": {
+  "file": "istanbul/bazaar.webp",
+  "small": "istanbul/bazaar-s.webp",
+  "title": "Istanbul 2013",
+  "author": "Andrij Bulba",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/andrijbulba/14072866152",
+  "commons": "train/4a4c7ccb2639bf92"
+ },
+ "istanbul/zincirli": {
+  "file": "istanbul/zincirli.webp",
+  "small": "istanbul/zincirli-s.webp",
+  "title": "Cruising the streets of Istanbul",
+  "author": "Mindaugas Danys",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mindaugasdanys/19620346608",
+  "commons": "train/2b9d8220496d8202"
+ },
+ "istanbul/eminonu": {
+  "file": "istanbul/eminonu.webp",
+  "small": "istanbul/eminonu-s.webp",
+  "title": "Folks fishing on the Galata Bridge",
+  "author": "shankar s.",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/shankaronline/15953457015",
+  "commons": "train/ddc7ee860fe2c63c"
+ },
+ "istanbul/eminonu-sunset": {
+  "file": "istanbul/eminonu-sunset.webp",
+  "small": "istanbul/eminonu-sunset-s.webp",
+  "title": "Galata Bridge showing typical Islamic patterns",
+  "author": "Jorge Láscar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jlascar/8394982133",
+  "commons": "train/6a812aeb86ee7d98"
+ },
+ "istanbul/eminonu-night": {
+  "file": "istanbul/eminonu-night.webp",
+  "small": "istanbul/eminonu-night-s.webp",
+  "title": "Galata Bridge at Night",
+  "author": "Andrey Belenko",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/belenko/4482444494",
+  "commons": "train/e955e69ed98aa917",
+  "pos": "50% 70%"
+ },
+ "istanbul/kadikoy": {
+  "file": "istanbul/kadikoy.webp",
+  "small": "istanbul/kadikoy-s.webp",
+  "title": "Uskudar Market, Istanbul Turkey",
+  "author": "Harold Litwiler",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/a_little_brighter/14497266658",
+  "commons": "train/f105acbd8077a7d8"
+ },
+ "istanbul/kadikoy-night": {
+  "file": "istanbul/kadikoy-night.webp",
+  "small": "istanbul/kadikoy-night-s.webp",
+  "title": "Istanbul by Nite",
+  "author": "FaceMePLS",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/faceme/7900141648",
+  "commons": "train/18ce7e2a26952bb9"
+ },
+ "istanbul/lokanta": {
+  "file": "istanbul/lokanta.webp",
+  "small": "istanbul/lokanta-s.webp",
+  "title": "Turkish restaurant in Sultanahmet",
+  "author": "Ivan Mlinaric",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/eye1/3912836043",
+  "commons": "train/8212a70a31f9ee43",
+  "pos": "65% 60%"
+ },
+ "istanbul/galata": {
+  "file": "istanbul/galata.webp",
+  "small": "istanbul/galata-s.webp",
+  "title": "Istanbul",
+  "author": "Sammy Six",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sammysix/9953921996",
+  "commons": "train/1eeb08872ca59996",
+  "pos": "40% 50%"
+ },
+ "istanbul/galata-night": {
+  "file": "istanbul/galata-night.webp",
+  "small": "istanbul/galata-night-s.webp",
+  "title": "Galata Tower, Istanbul",
+  "author": "Gyles Glover",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gylesglover/16475648557",
+  "commons": "train/743944cbd0bf8f74",
+  "pos": "40% 40%"
+ },
+ "istanbul/istiklal-tram": {
+  "file": "istanbul/istiklal-tram.webp",
+  "small": "istanbul/istiklal-tram-s.webp",
+  "title": "Istiklal Walking Street with Trams",
+  "author": "Christopher",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/qilin/3947428599",
+  "commons": "train/6300deddbb92e2b8",
+  "pos": "70% 50%"
+ },
+ "istanbul/airport": {
+  "file": "istanbul/airport.webp",
+  "small": "istanbul/airport-s.webp",
+  "title": "IST Turkish Airlines Newspaper Stand",
+  "author": "Stefan Krasowski",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rapidtravelchai/8708768844",
+  "commons": "train/9ae42d4a185d435b"
+ },
+ "istanbul/metro-m11": {
+  "file": "istanbul/metro-m11.webp",
+  "small": "istanbul/metro-m11-s.webp",
+  "title": "Trains parked at Marmaray station",
+  "author": "shankar s.",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/shankaronline/15766073068",
+  "commons": "train/9a68f8b21c0fcc07",
+  "pos": "45% 40%"
+ },
+ "istanbul/halic-bridge": {
+  "file": "istanbul/halic-bridge.webp",
+  "small": "istanbul/halic-bridge-s.webp",
+  "title": "New bridge on the Golden Horn (Halic)",
+  "author": "Esin Üstün",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pamas/14858594489",
+  "commons": "train/cb9194416215c5c5",
+  "pos": "35% 50%"
+ },
+ "istanbul/ferry-deck": {
+  "file": "istanbul/ferry-deck.webp",
+  "small": "istanbul/ferry-deck-s.webp",
+  "title": "TRANSPORTATION İSTANBUL",
+  "author": "Oğuzhan Abdik",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/oguzhanabdik/18798078142",
+  "commons": "train/c7acbda18841d18c"
+ },
+ "istanbul/ferry-tea": {
+  "file": "istanbul/ferry-tea.webp",
+  "small": "istanbul/ferry-tea-s.webp",
+  "title": "Tea Culture in Turkey",
+  "author": "Jeffrey Bary",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/70118259@N00/8265606390",
+  "commons": "train/b461da80a08f7fc9",
+  "pos": "45% 70%"
+ },
+ "istanbul/ferry-skyline": {
+  "file": "istanbul/ferry-skyline.webp",
+  "small": "istanbul/ferry-skyline-s.webp",
+  "title": "The Golden Horn of Istanbul",
+  "author": "Debra Roby",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/darinhercules/634976232",
+  "commons": "train/6a3ff2db20e5dc4d",
+  "pos": "40% 40%"
+ },
+ "istanbul/haydarpasa": {
+  "file": "istanbul/haydarpasa.webp",
+  "small": "istanbul/haydarpasa-s.webp",
+  "title": "Arriving at Kadiköy",
+  "author": "Petteri Sulonen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/primejunta/6472615003",
+  "commons": "train/4aac02d1f996e3d8",
+  "pos": "70% 40%"
+ },
+ "istanbul/tram-t1": {
+  "file": "istanbul/tram-t1.webp",
+  "small": "istanbul/tram-t1-s.webp",
+  "title": "Tramway -T1- (Istanbul, Turkey)",
+  "author": "t-mizo",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tmizo/7622111442",
+  "commons": "train/8d252d97ac2b0d6e",
+  "pos": "60% 50%"
+ },
+ "istanbul/tram-gulhane": {
+  "file": "istanbul/tram-gulhane.webp",
+  "small": "istanbul/tram-gulhane-s.webp",
+  "title": "El tranvía de Estambul",
+  "author": "Iker Merodio",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ikermerodio/3166356737",
+  "commons": "train/e2019150a77e241a",
+  "pos": "55% 60%"
+ },
+ "istanbul/serpme": {
+  "file": "istanbul/serpme.webp",
+  "small": "istanbul/serpme-s.webp",
+  "title": "Turkish breakfast in Besiktas Istanbul",
+  "author": "Danwithnoname",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/93459902@N07/10025990343",
+  "commons": "train/edf758cdbd03e8bd",
+  "pos": "50% 60%"
+ },
+ "istanbul/menemen": {
+  "file": "istanbul/menemen.webp",
+  "small": "istanbul/menemen-s.webp",
+  "title": "breakfast: menemen",
+  "author": "Paul Keller",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/paulk/5153426633",
+  "commons": "train/7dd1c7ef1b2d7485",
+  "pos": "40% 55%"
+ },
+ "istanbul/bal-kaymak": {
+  "file": "istanbul/bal-kaymak.webp",
+  "small": "istanbul/bal-kaymak-s.webp",
+  "title": "Turkish breakfast",
+  "author": "pocketcultures",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pocketcultures/5164256214",
+  "commons": "train/5d4ea326da93641c",
+  "pos": "55% 70%"
+ },
+ "istanbul/cay": {
+  "file": "istanbul/cay.webp",
+  "small": "istanbul/cay-s.webp",
+  "title": "Cup of tea in Istanbul",
+  "author": "Martin Lindstrom",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lindstrom/104114415",
+  "commons": "train/b1a69cf7e06144a5",
+  "pos": "60% 65%"
+ },
+ "istanbul/kahve": {
+  "file": "istanbul/kahve.webp",
+  "small": "istanbul/kahve-s.webp",
+  "title": "Istanbul, Turkey",
+  "author": "Robbie Shade",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rjshade/7979631350",
+  "commons": "test/cefa59b3e4ac7b5d",
+  "pos": "35% 55%"
+ },
+ "istanbul/mercimek": {
+  "file": "istanbul/mercimek.webp",
+  "small": "istanbul/mercimek-s.webp",
+  "title": "soup in istanbul",
+  "author": "abnat",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/38761913@N03/3564416458/",
+  "commons": "train/42c9dabdaecf6d1d",
+  "pos": "70% 65%"
+ },
+ "istanbul/kuru-fasulye": {
+  "file": "istanbul/kuru-fasulye.webp",
+  "small": "istanbul/kuru-fasulye-s.webp",
+  "title": "Kurufasulye / Haricot beans / 白インゲン豆の煮込み",
+  "author": "Jun Seita",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jseita/6222173280",
+  "commons": "test/93c26c81c3d6ad8a",
+  "pos": "50% 60%"
+ },
+ "istanbul/hunkar": {
+  "file": "istanbul/hunkar.webp",
+  "small": "istanbul/hunkar-s.webp",
+  "title": "Istanbul'lu Sultan's Delight",
+  "author": "snowpea&amp;bokchoi",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bokchoi-snowpea/4866382038",
+  "commons": "train/11d1a1ea4e51f9ef"
+ },
+ "istanbul/karniyarik": {
+  "file": "istanbul/karniyarik.webp",
+  "small": "istanbul/karniyarik-s.webp",
+  "title": "Stuffed Eggplant",
+  "author": "Julie Magro",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/magro-family/4007055558",
+  "commons": "test/ef30983695280231"
+ },
+ "istanbul/sutlac": {
+  "file": "istanbul/sutlac.webp",
+  "small": "istanbul/sutlac-s.webp",
+  "title": "Arroz con Leche",
+  "author": "Javier Lastras",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jlastras/4239773043",
+  "commons": "train/8862e24559db8d98"
+ }
+}

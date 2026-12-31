@@ -1,0 +1,135 @@
+{
+  "room": {
+    "oi": "train/36a56f2aec5afbe5",
+    "pos": "58% 50%"
+  },
+  "window": {
+    "oi": "train/3bb28f05a57cda00",
+    "pos": "70% 50%"
+  },
+  "village": {
+    "oi": "train/bf8477aec945af35",
+    "pos": "60% 70%"
+  },
+  "village-night": {
+    "oi": "train/91fd73639552adb2"
+  },
+  "stube": {
+    "oi": "train/4a47ec3071c470a9"
+  },
+  "station": {
+    "oi": "train/a47d28199cd823f0"
+  },
+  "staubbach": {
+    "oi": "train/26fa7d08ff680a9c",
+    "pos": "78% 45%"
+  },
+  "valley": {
+    "oi": "train/0be9d79ccf502f3c",
+    "pos": "50% 60%"
+  },
+  "trummelbach": {
+    "oi": "train/635e1a04b7f1a1df",
+    "pos": "35% 50%"
+  },
+  "hut": {
+    "oi": "train/3664fcaca36c43c8",
+    "pos": "60% 50%"
+  },
+  "wengen": {
+    "oi": "train/bac7bead1462ac6b"
+  },
+  "murren": {
+    "oi": "train/1cce701dd8c1407c"
+  },
+  "murren-sunset": {
+    "oi": "train/99c50d08eee089f3",
+    "pos": "60% 50%"
+  },
+  "terrace": {
+    "oi": "train/664a48e3fb41ba52",
+    "pos": "70% 60%"
+  },
+  "iseltwald": {
+    "oi": "train/d02d90b799972954"
+  },
+  "dish-fondue": {
+    "oi": "train/784fcf0fc0fa249f",
+    "pos": "30% 15%"
+  },
+  "dish-raclette": {
+    "oi": "train/b85045d7655e14f9"
+  },
+  "dish-rosti": {
+    "oi": "test/ab2a16f507ff93d4"
+  },
+  "dish-meringue": {
+    "oi": "train/4288ceefca0b4f07"
+  },
+  "dish-beer": {
+    "oi": "train/00e6ff0ba3e1deb1",
+    "pos": "85% 40%"
+  },
+  "dish-aelplermagronen": {
+    "oi": "test/3a8b711ebbe55739"
+  },
+  "dish-hobelkaese": {
+    "oi": "validation/4b6d3c391753e5ce"
+  },
+  "dish-nussgipfel": {
+    "oi": "train/2fb9ae0cff508a2d"
+  },
+  "dish-rivella": {
+    "oi": "train/121980ef9352843e",
+    "pos": "45% 50%"
+  },
+  "dish-schale": {
+    "oi": "train/63abc10e0b5d1717",
+    "pos": "60% 35%"
+  },
+  "ride-zrh": {
+    "oi": "train/5cde059cc3c0ccea",
+    "pos": "75% 60%"
+  },
+  "ride-thunersee": {
+    "oi": "train/39e7b7d36d8e3794",
+    "pos": "45% 75%"
+  },
+  "ride-bob": {
+    "oi": "train/9c82967db8cb5f56",
+    "pos": "45% 50%"
+  },
+  "ride-valley": {
+    "oi": "train/d59ab26222e66ac1"
+  },
+  "ride-wab-station": {
+    "oi": "train/932a301d3f80b650",
+    "pos": "60% 60%"
+  },
+  "ride-wab-valley": {
+    "oi": "train/4a8bb232b7a107df"
+  },
+  "ride-wab-wengen": {
+    "oi": "train/d42f7e6982a33547",
+    "pos": "30% 80%"
+  },
+  "ride-cabin": {
+    "oi": "test/f2f9e82d15808a60",
+    "pos": "45% 40%"
+  },
+  "ride-blm": {
+    "oi": "train/77e6703ff824bf48"
+  },
+  "ride-winteregg": {
+    "oi": "train/e812382beb5738cf"
+  },
+  "ride-ship": {
+    "oi": "train/386d43c60cafd5f1"
+  },
+  "ride-lake": {
+    "oi": "train/3fa0f3ddb7f4f955"
+  },
+  "ride-iseltwald": {
+    "oi": "train/4122b3b852029917"
+  }
+}

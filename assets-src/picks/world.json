@@ -1,0 +1,10 @@
+{
+  "departures": { "oi": "train/0d0f3f991163373d", "pos": "50% 15%" },
+  "gate": { "oi": "train/d8c6c4f70fba2e12", "pos": "55% 45%" },
+  "window": { "oi": "train/8d2c2b3e9d6f3a05" },
+  "window-dusk": { "oi": "train/ab1c9edca98a2b0b" },
+  "window-night": { "oi": "train/8f58df04acc3b1f4", "pos": "50% 65%" },
+  "tgv": { "oi": "train/1cf6f4f60d6367e3", "pos": "65% 50%" },
+  "train-window": { "oi": "train/c146d861e47aec32", "pos": "55% 60%" },
+  "title": { "oi": "train/4629fb36a2b27981" }
+}

@@ -1,0 +1,87 @@
+{
+ "world/departures": {
+  "file": "world/departures.webp",
+  "small": "world/departures-s.webp",
+  "title": "Flughafen München - Airport Munich",
+  "author": "digital cat",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/14646075@N03/4581765179",
+  "commons": "train/0d0f3f991163373d",
+  "pos": "50% 15%"
+ },
+ "world/gate": {
+  "file": "world/gate.webp",
+  "small": "world/gate-s.webp",
+  "title": "Our plane",
+  "author": "Karl Baron",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kalleboo/4612213948",
+  "commons": "train/d8c6c4f70fba2e12",
+  "pos": "55% 45%"
+ },
+ "world/window": {
+  "file": "world/window.webp",
+  "small": "world/window-s.webp",
+  "title": "31/52 - Plane Wing",
+  "author": "Scott Akerman",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sterlic/6050506619",
+  "commons": "train/8d2c2b3e9d6f3a05"
+ },
+ "world/window-dusk": {
+  "file": "world/window-dusk.webp",
+  "small": "world/window-dusk-s.webp",
+  "title": "flight wing and the clouds before the sunset",
+  "author": "Dreamcious .com",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dreamcious/3981292061",
+  "commons": "train/ab1c9edca98a2b0b"
+ },
+ "world/window-night": {
+  "file": "world/window-night.webp",
+  "small": "world/window-night-s.webp",
+  "title": "Miami by night from airplane",
+  "author": "Milan Boers",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/milanboers/3506604505",
+  "commons": "train/8f58df04acc3b1f4",
+  "pos": "50% 65%"
+ },
+ "world/tgv": {
+  "file": "world/tgv.webp",
+  "small": "world/tgv-s.webp",
+  "title": "TGV D 713 DASYE ext - 2",
+  "author": "8Uhr",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/arthurdubut/4912718240",
+  "commons": "train/1cf6f4f60d6367e3",
+  "pos": "65% 50%"
+ },
+ "world/train-window": {
+  "file": "world/train-window.webp",
+  "small": "world/train-window-s.webp",
+  "title": "on the Glacier Express",
+  "author": "AleGranholm",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/darthale/15437112515",
+  "commons": "train/c146d861e47aec32",
+  "pos": "55% 60%"
+ },
+ "world/title": {
+  "file": "world/title.webp",
+  "small": "world/title-s.webp",
+  "title": "Sunset on Oak Knoll Road",
+  "author": "John Morgan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/aidanmorgan/2977465622",
+  "commons": "train/4629fb36a2b27981"
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "reykjavik/guesthouse-room": {
+  "file": "reykjavik/guesthouse-room.webp",
+  "small": "reykjavik/guesthouse-room-s.webp",
+  "title": "Bedroom at Avenue Hotel in Copenhagen",
+  "author": "Heather Cowper",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/heatheronhertravels/5179142851",
+  "commons": "train/eb1addd015823657"
+ },
+ "reykjavik/window-esja": {
+  "file": "reykjavik/window-esja.webp",
+  "small": "reykjavik/window-esja-s.webp",
+  "title": "Iceland",
+  "author": "maalikah hartley",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/maalikah86/20332879518",
+  "commons": "train/1b68f8d0d3b449b0",
+  "pos": "60% 55%"
+ },
+ "reykjavik/bsi-terminal": {
+  "file": "reykjavik/bsi-terminal.webp",
+  "small": "reykjavik/bsi-terminal-s.webp",
+  "title": "Reykjavík Bus Station 6",
+  "author": "Bill Ward",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/billward/4889160463",
+  "commons": "train/fa14cf66f654a7d3",
+  "pos": "35% 55%"
+ },
+ "reykjavik/skolavordustigur": {
+  "file": "reykjavik/skolavordustigur.webp",
+  "small": "reykjavik/skolavordustigur-s.webp",
+  "title": "Looking down Skólavörðustígur",
+  "author": "Ben Husmann",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/benhusmann/4619623487/",
+  "commons": "train/5591a85e8a04cd64"
+ },
+ "reykjavik/hallgrimskirkja-night": {
+  "file": "reykjavik/hallgrimskirkja-night.webp",
+  "small": "reykjavik/hallgrimskirkja-night-s.webp",
+  "title": "Hallgrímskirkja",
+  "author": "joaosilvaferreira",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/joaosilvaferreira/20822964961",
+  "commons": "train/a78716634a8392d9",
+  "pos": "45% 50%"
+ },
+ "reykjavik/old-harbour": {
+  "file": "reykjavik/old-harbour.webp",
+  "small": "reykjavik/old-harbour-s.webp",
+  "title": "Reykjavik Harbour 10pm",
+  "author": "Daniel ............",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/loshak/7347467586",
+  "commons": "train/b7d7f07a0536006f"
+ },
+ "reykjavik/sun-voyager": {
+  "file": "reykjavik/sun-voyager.webp",
+  "small": "reykjavik/sun-voyager-s.webp",
+  "title": "Sólfarið Iceland 2001",
+  "author": "O Palsson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/opalsson/2953158144",
+  "commons": "train/738be9b790948cb8",
+  "pos": "45% 60%"
+ },
+ "reykjavik/geothermal-pool": {
+  "file": "reykjavik/geothermal-pool.webp",
+  "small": "reykjavik/geothermal-pool-s.webp",
+  "title": "Mývatn nature baths",
+  "author": "MindsEye_PJ",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mindseye_pj/7899895584",
+  "commons": "train/afd08d0b6d538d17",
+  "pos": "45% 60%"
+ },
+ "reykjavik/grotta": {
+  "file": "reykjavik/grotta.webp",
+  "small": "reykjavik/grotta-s.webp",
+  "title": "Reykjavík Skyline",
+  "author": "Börkur Sigurbjörnsson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/borkurdotnet/5200923183",
+  "commons": "train/711a0b225675b4de"
+ },
+ "reykjavik/grotta-aurora": {
+  "file": "reykjavik/grotta-aurora.webp",
+  "small": "reykjavik/grotta-aurora-s.webp",
+  "title": "Iceland_aurora_Höfn_20",
+  "author": "Emil Kepko",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/emilkepko/8755449672",
+  "commons": "train/7338ce4d55b0c569",
+  "pos": "65% 50%"
+ },
+ "reykjavik/seljalandsfoss": {
+  "file": "reykjavik/seljalandsfoss.webp",
+  "small": "reykjavik/seljalandsfoss-s.webp",
+  "title": "Seljalandsfoss",
+  "author": "Anita Ritenour",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/puliarfanita/14971362747",
+  "commons": "train/050a389534389c38",
+  "pos": "35% 45%"
+ },
+ "reykjavik/seljalandsfoss-behind": {
+  "file": "reykjavik/seljalandsfoss-behind.webp",
+  "small": "reykjavik/seljalandsfoss-behind-s.webp",
+  "title": "Iceland Waterfall",
+  "author": "_Bluenose Girl",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yhzgirl/16167776779",
+  "commons": "train/8a93db6896e9ce65",
+  "pos": "60% 50%"
+ },
+ "reykjavik/gljufrabui": {
+  "file": "reykjavik/gljufrabui.webp",
+  "small": "reykjavik/gljufrabui-s.webp",
+  "title": "Canyon Waterfall",
+  "author": "Jeff Hitchcock",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/arbron/8317574532/",
+  "commons": "train/2ab95e232dc02e50",
+  "pos": "62% 45%"
+ },
+ "reykjavik/reynisfjara": {
+  "file": "reykjavik/reynisfjara.webp",
+  "small": "reykjavik/reynisfjara-s.webp",
+  "title": "Iceland",
+  "author": "Moyan Brenn",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/aigle_dore/14110762537/in/photostream/",
+  "commons": "test/8831ce30736a1987",
+  "pos": "50% 40%"
+ },
+ "reykjavik/reynisfjara-columns": {
+  "file": "reykjavik/reynisfjara-columns.webp",
+  "small": "reykjavik/reynisfjara-columns-s.webp",
+  "title": "Skaftafell National Park, Svartifoss",
+  "author": "Arian Zwegers",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/azwegers/6817603945",
+  "commons": "train/ad0afcd2766d0df3",
+  "pos": "50% 40%"
+ },
+ "reykjavik/strokkur": {
+  "file": "reykjavik/strokkur.webp",
+  "small": "reykjavik/strokkur-s.webp",
+  "title": "geysir",
+  "author": "Lindz Graham",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lindzgraham/1303615747",
+  "commons": "test/9a22052434795ece",
+  "pos": "55% 50%"
+ },
+ "reykjavik/blesi-pool": {
+  "file": "reykjavik/blesi-pool.webp",
+  "small": "reykjavik/blesi-pool-s.webp",
+  "title": "Iceland March 5, 2011 017",
+  "author": "Nora Morgan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/noramorgan/6811606412",
+  "commons": "test/121969f2deaa8c42"
+ },
+ "reykjavik/seljavallalaug": {
+  "file": "reykjavik/seljavallalaug.webp",
+  "small": "reykjavik/seljavallalaug-s.webp",
+  "title": "Landmannalaugar",
+  "author": "Pedro Plassen Lopes",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/plassen/49774458",
+  "commons": "train/e87e421ca5fd2e6a",
+  "pos": "45% 50%"
+ },
+ "reykjavik/dish-humarsupa": {
+  "file": "reykjavik/dish-humarsupa.webp",
+  "small": "reykjavik/dish-humarsupa-s.webp",
+  "title": "Icelandic Fish Soup",
+  "author": "Sarah_Ackerman",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sackerman519/5910564254",
+  "commons": "test/91342f4e202c2bc6"
+ },
+ "reykjavik/dish-plokkfiskur": {
+  "file": "reykjavik/dish-plokkfiskur.webp",
+  "small": "reykjavik/dish-plokkfiskur-s.webp",
+  "title": "Plokkfiskur",
+  "author": "Aapo Haapanen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/decade_null/6227416241",
+  "commons": "train/0021334e7849b4dc"
+ },
+ "reykjavik/dish-fish-of-day": {
+  "file": "reykjavik/dish-fish-of-day.webp",
+  "small": "reykjavik/dish-fish-of-day-s.webp",
+  "title": "Delicious fish in a cast iron pan with slices of lemon and herbs",
+  "author": "Geoff Peters",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gpeters/13660264495",
+  "commons": "train/c441eb8eb1d80488",
+  "pos": "40% 50%"
+ },
+ "reykjavik/dish-rye-trout": {
+  "file": "reykjavik/dish-rye-trout.webp",
+  "small": "reykjavik/dish-rye-trout-s.webp",
+  "title": "Reykjavik - Great Breakfast",
+  "author": "Jiashiang",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wangjs/6794204000",
+  "commons": "train/a24ec067002c849e",
+  "pos": "45% 40%"
+ },
+ "reykjavik/dish-kaffi": {
+  "file": "reykjavik/dish-kaffi.webp",
+  "small": "reykjavik/dish-kaffi-s.webp",
+  "title": "BLACK COFFEE",
+  "author": "david pacey",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/63723146@N08/11288827415",
+  "commons": "train/7c55ae9d92c70132"
+ },
+ "reykjavik/dish-kleina": {
+  "file": "reykjavik/dish-kleina.webp",
+  "small": "reykjavik/dish-kleina-s.webp",
+  "title": "Anelli dolci al cardamomo",
+  "author": "fugzu",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/70253321@N00/15696051009",
+  "commons": "train/97a599a2bf7760bc"
+ },
+ "reykjavik/dish-snudur": {
+  "file": "reykjavik/dish-snudur.webp",
+  "small": "reykjavik/dish-snudur-s.webp",
+  "title": "Cinnamon Rolls",
+  "author": "Whitney",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/whitneyinchicago/3435296702",
+  "commons": "train/155200a6299bfdd8"
+ },
+ "reykjavik/dish-skyr": {
+  "file": "reykjavik/dish-skyr.webp",
+  "small": "reykjavik/dish-skyr-s.webp",
+  "title": "Skyr and Icelandic Malt",
+  "author": "jayneandd",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jayneandd/4191103958",
+  "commons": "train/0604dce730b514a2",
+  "pos": "35% 50%"
+ },
+ "reykjavik/ride-keflavik-lava": {
+  "file": "reykjavik/ride-keflavik-lava.webp",
+  "small": "reykjavik/ride-keflavik-lava-s.webp",
+  "title": "Heather in the evil lava moss fields",
+  "author": "Jason Eppink",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jasoneppink/4016335353",
+  "commons": "train/68a0f160f54b5091"
+ },
+ "reykjavik/ride-reykjanesbraut": {
+  "file": "reykjavik/ride-reykjanesbraut.webp",
+  "small": "reykjavik/ride-reykjanesbraut-s.webp",
+  "title": "Berunes, Iceland",
+  "author": "Nick",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/34517490@N00/7937176450",
+  "commons": "train/5ff18fbc65791005",
+  "pos": "60% 60%"
+ },
+ "reykjavik/ride-reykjavik-skyline": {
+  "file": "reykjavik/ride-reykjavik-skyline.webp",
+  "small": "reykjavik/ride-reykjavik-skyline-s.webp",
+  "title": "View from Perlan, Reykjavik",
+  "author": "Luc Van Braekel",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lucvanbraekel/2576181950",
+  "commons": "train/29e009fd832172ff",
+  "pos": "55% 40%"
+ },
+ "reykjavik/ride-hellisheidi": {
+  "file": "reykjavik/ride-hellisheidi.webp",
+  "small": "reykjavik/ride-hellisheidi-s.webp",
+  "title": "Hellisheidi geothermal power plant",
+  "author": "ThinkGeoEnergy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/thinkgeoenergy/4474060984",
+  "commons": "train/7b7932b4123ba0bb"
+ },
+ "reykjavik/ride-lowland-horses": {
+  "file": "reykjavik/ride-lowland-horses.webp",
+  "small": "reykjavik/ride-lowland-horses-s.webp",
+  "title": "icelandic horses",
+  "author": "gamene",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gamene/4340122442",
+  "commons": "train/37c115c836b26e19",
+  "pos": "50% 60%"
+ },
+ "reykjavik/ride-eyjafjoll": {
+  "file": "reykjavik/ride-eyjafjoll.webp",
+  "small": "reykjavik/ride-eyjafjoll-s.webp",
+  "title": "Iceland Volcano",
+  "author": "Mark Bray",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/braydawg/8554826085",
+  "commons": "train/988809727ecf8806"
+ },
+ "reykjavik/ride-skogafoss": {
+  "file": "reykjavik/ride-skogafoss.webp",
+  "small": "reykjavik/ride-skogafoss-s.webp",
+  "title": "Der Skógafoss",
+  "author": "Michael Voelker",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mvoelker/4964679610",
+  "commons": "train/9978038941c6df16",
+  "pos": "60% 50%"
+ },
+ "reykjavik/ride-dyrholaey": {
+  "file": "reykjavik/ride-dyrholaey.webp",
+  "small": "reykjavik/ride-dyrholaey-s.webp",
+  "title": "Dyrholaey Puffins",
+  "author": "Trent McBride",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mctrent/9735852159",
+  "commons": "train/fd480e302f644936",
+  "pos": "35% 60%"
+ },
+ "reykjavik/ride-thingvellir": {
+  "file": "reykjavik/ride-thingvellir.webp",
+  "small": "reykjavik/ride-thingvellir-s.webp",
+  "title": "Thingvellir, Iceland",
+  "author": "Bryan Pocius",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pocius/4439072604",
+  "commons": "train/d8c33173039f049c"
+ },
+ "reykjavik/ride-laugarvatn": {
+  "file": "reykjavik/ride-laugarvatn.webp",
+  "small": "reykjavik/ride-laugarvatn-s.webp",
+  "title": "West Iceland: I",
+  "author": "Basheer Tome",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/basheertome/18928831929",
+  "commons": "train/dba21e9f4ba6d261"
+ },
+ "reykjavik/ride-haukadalur": {
+  "file": "reykjavik/ride-haukadalur.webp",
+  "small": "reykjavik/ride-haukadalur-s.webp",
+  "title": "Landscape in Geysir",
+  "author": "Katie Lips",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/katielips/16234502139",
+  "commons": "train/daa7d6ddeb16708e"
+ }
+}
